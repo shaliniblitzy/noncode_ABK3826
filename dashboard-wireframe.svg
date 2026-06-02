@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <title>Dashboard Wireframe</title>
+  <rect width="800" height="600" fill="#F3F4F6"/>
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="200" height="600" fill="#1F2937"/>
+  <rect x="16" y="60" width="168" height="40" rx="6" fill="#374151"/>
+  <rect x="24" y="70" width="20" height="20" rx="4" fill="#6B7280"/>
+  <rect x="52" y="74" width="73" height="12" rx="3" fill="#9CA3AF"/>
+  <rect x="16" y="120" width="168" height="40" rx="6" fill="#374151"/>
+  <rect x="24" y="130" width="20" height="20" rx="4" fill="#6B7280"/>
+  <rect x="52" y="134" width="88" height="12" rx="3" fill="#9CA3AF"/>
+  <rect x="16" y="180" width="168" height="40" rx="6" fill="#374151"/>
+  <rect x="24" y="190" width="20" height="20" rx="4" fill="#6B7280"/>
+  <rect x="52" y="194" width="79" height="12" rx="3" fill="#9CA3AF"/>
+  <rect x="16" y="240" width="168" height="40" rx="6" fill="#374151"/>
+  <rect x="24" y="250" width="20" height="20" rx="4" fill="#6B7280"/>
+  <rect x="52" y="254" width="82" height="12" rx="3" fill="#9CA3AF"/>
+  <rect x="16" y="300" width="168" height="40" rx="6" fill="#374151"/>
+  <rect x="24" y="310" width="20" height="20" rx="4" fill="#6B7280"/>
+  <rect x="52" y="314" width="87" height="12" rx="3" fill="#9CA3AF"/>
+  <rect x="16" y="360" width="168" height="40" rx="6" fill="#374151"/>
+  <rect x="24" y="370" width="20" height="20" rx="4" fill="#6B7280"/>
+  <rect x="52" y="374" width="65" height="12" rx="3" fill="#9CA3AF"/>
+  <rect x="16" y="420" width="168" height="40" rx="6" fill="#374151"/>
+  <rect x="24" y="430" width="20" height="20" rx="4" fill="#6B7280"/>
+  <rect x="52" y="434" width="62" height="12" rx="3" fill="#9CA3AF"/>
+  <rect x="16" y="480" width="168" height="40" rx="6" fill="#374151"/>
+  <rect x="24" y="490" width="20" height="20" rx="4" fill="#6B7280"/>
+  <rect x="52" y="494" width="84" height="12" rx="3" fill="#9CA3AF"/>
+  <!-- Main content area -->
+  <rect x="216" y="16" width="568" height="80" rx="8" fill="white"/>
+  <rect x="232" y="32" width="200" height="20" rx="4" fill="#E5E7EB"/>
+  <rect x="232" y="60" width="120" height="16" rx="3" fill="#F3F4F6"/>
+  <rect x="216" y="112" width="176" height="120" rx="8" fill="white"/>
+  <rect x="232" y="128" width="80" height="14" rx="3" fill="#E5E7EB"/>
+  <rect x="232" y="152" width="60" height="36" rx="4" fill="#4F46E5"/>
+  <rect x="232" y="196" width="140" height="12" rx="3" fill="#F3F4F6"/>
+  <rect x="408" y="112" width="176" height="120" rx="8" fill="white"/>
+  <rect x="424" y="128" width="80" height="14" rx="3" fill="#E5E7EB"/>
+  <rect x="424" y="152" width="60" height="36" rx="4" fill="#4F46E5"/>
+  <rect x="424" y="196" width="140" height="12" rx="3" fill="#F3F4F6"/>
+  <rect x="600" y="112" width="176" height="120" rx="8" fill="white"/>
+  <rect x="616" y="128" width="80" height="14" rx="3" fill="#E5E7EB"/>
+  <rect x="616" y="152" width="60" height="36" rx="4" fill="#4F46E5"/>
+  <rect x="616" y="196" width="140" height="12" rx="3" fill="#F3F4F6"/>
+</svg>

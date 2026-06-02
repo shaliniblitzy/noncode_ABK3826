@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pipeline xmlns="http://www.example.com/pipeline/1.0">
+  <metadata>
+    <name>data-ingestion-pipeline</name>
+    <version>3.1.0</version>
+    <owner>data-team</owner>
+  </metadata>
+  <stages>
+    <stage id="extract" order="1">
+      <name>Extract</name>
+      <type>source</type>
+      <connector>jdbc</connector>
+      <config>
+        <url>jdbc:postgresql://source-db:5432/warehouse</url>
+        <query>SELECT * FROM events WHERE created_at &gt; :last_run</query>
+        <batch-size>5000</batch-size>
+      </config>
+    </stage>
+    <stage id="transform" order="2">
+      <name>Transform</name>
+      <type>processor</type>
+      <transformations>
+        <transform type="filter"><condition>status != 'deleted'</condition></transform>
+        <transform type="map"><field from="ts" to="event_time" cast="timestamp"/></transform>
+        <transform type="enrich"><lookup table="dim_user" key="user_id"/></transform>
+      </transformations>
+    </stage>
+    <stage id="load" order="3">
+      <name>Load</name>
+      <type>sink</type>
+      <connector>s3</connector>
+      <config>
+        <bucket>data-lake-prod</bucket>
+        <prefix>events/year={year}/month={month}/</prefix>
+        <format>parquet</format>
+        <compression>snappy</compression>
+        <partition-by>event_date</partition-by>
+      </config>
+    </stage>
+  </stages>
+  <schedule>
+    <cron>0 */2 * * *</cron>
+    <timezone>UTC</timezone>
+    <retry>
+      <max-attempts>3</max-attempts>
+      <backoff>exponential</backoff>
+    </retry>
+  </schedule>
+</pipeline>
